@@ -1,0 +1,11 @@
+{
+  "// User-level install": "Merge this 'mcp.servers' block into your VS Code user settings.json (Cmd+Shift+P → 'Preferences: Open User Settings (JSON)'). This makes the Kudosity MCP server available to Copilot in every workspace, instead of only when this repo is opened as a workspace.",
+  "mcp": {
+    "servers": {
+      "kudosity": {
+        "type": "http",
+        "url": "https://developers.kudosity.com/mcp"
+      }
+    }
+  }
+}
