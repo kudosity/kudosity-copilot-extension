@@ -170,7 +170,6 @@ Your env vars aren't set in the shell that Copilot's terminal uses. After editin
 ├── README.md                       # This file
 ├── LICENSE                         # MIT
 ├── CHANGELOG.md                    # Release notes
-├── PROJECT.md                      # Internal project plan / roadmap
 ├── .vscode/mcp.json                # Workspace MCP config for VS Code Copilot
 ├── .github/copilot-instructions.md # Persistent Copilot context
 ├── configs/
