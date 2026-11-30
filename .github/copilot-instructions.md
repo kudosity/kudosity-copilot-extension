@@ -60,7 +60,7 @@ Use `curl` commands for all API calls via Copilot Agent Mode's terminal. The `ku
 ```bash
 curl -s -X POST "https://api.transmitsms.com/{endpoint}" \
   -u "${KUDOSITY_API_KEY}:${KUDOSITY_API_SECRET}" \
-  -H "User-Agent: kudosity-copilot-extension/1.0.0" \
+  -H "User-Agent: kudosity-copilot-extension/1.0.1" \
   -d "param1=value1&param2=value2"
 ```
 
@@ -68,7 +68,7 @@ curl -s -X POST "https://api.transmitsms.com/{endpoint}" \
 ```bash
 curl -s -X POST "https://api.transmitmessage.com/v2/{endpoint}" \
   -H "x-api-key: ${KUDOSITY_API_KEY}" \
-  -H "User-Agent: kudosity-copilot-extension/1.0.0" \
+  -H "User-Agent: kudosity-copilot-extension/1.0.1" \
   -H "Content-Type: application/json" \
   -d '{"key": "value"}'
 ```
